@@ -1,18 +1,15 @@
-## Hi there 👋
+# Hello World 👋  
 
+I’m **Divyanshi Sharma**, welcome to my GitHub profile! 🚀  
 
-**divyanshisharma61/divyanshisharma61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on 
-- 🌱 I’m currently learning python
-- 👯 I’m looking to collaborate on projects
-- 🤔 I’m looking for help with 
-- 💬 Ask me about ...
-- 📫 How to reach me: bhardwajdivyanshi772@gmail.com
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 Currently working on enhancing my coding skills  
+- 🐍 Learning **Python** and exploring programming concepts  
+- 👯 Open to collaborating on interesting projects  
+- 🤝 Seeking guidance on building real-world projects  
+- 💬 Let’s talk about coding, problem-solving, and tech learning  
+- 📫 Reach me at: **bhardwajdivyanshi772@gmail.com**  
+- 😄 Pronouns: She/Her  
+- ⚡ Fun fact: I see coding as a creative art 🎨 mixed with logic 🔢  
 
 
 
