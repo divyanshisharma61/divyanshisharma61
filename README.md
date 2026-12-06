@@ -12,15 +12,15 @@ I’m **Divyanshi**, welcome to my GitHub profile! 🚀
 
 
 
-
-- 🔭 Currently working on enhancing my coding skills  
-- 🐍 Learning **Python** and exploring programming concepts  
-- 👯 Open to collaborating on interesting projects  
-- 🤝 Seeking guidance on building real-world projects  
-- 💬 Let’s talk about coding, problem-solving, and tech learning  
-- 📫 Reach me at: **bhardwajdivyanshi772@gmail.com**  
-- 😄 Pronouns: She/Her  
-- ⚡ Fun fact: I see coding as a creative art 🎨 mixed with logic 🔢
+- 🔭 Currently working on **Full Stack Web Development** and strengthening my problem-solving skills
+- 🌱 Learning **React.js, Node.js, Express.js, and Backend Development**
+- 💻 Practicing **Data Structures & Algorithms in C++**
+- 👯 Open to collaborating on interesting **Web Development and Open-Source Projects**
+- 🤝 Exploring opportunities to build impactful, real-world projects
+- 💬 Let's talk about **Web Development, DSA, C++, JavaScript, and Technology**
+- 📫 Reach me at: **bhardwajdivyanshi772@gmail.com**
+- 😄 Pronouns: **She/Her**
+- ⚡ Fun fact: I believe coding is where **creativity meets logic** 🎨💻
  <br><br><br>
 
 
