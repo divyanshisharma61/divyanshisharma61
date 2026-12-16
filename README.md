@@ -76,16 +76,9 @@ I’m **Divyanshi**, welcome to my GitHub profile! 🚀
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 <br>
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=divyanshisharma61&theme=rose&hide_border=false&include_all_commits=true&count_private=false)<br/>
-
 ![](https://nirzak-streak-stats.vercel.app/?user=divyanshisharma61&theme=rose&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshisharma61&theme=rose&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
-<br>
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=divyanshisharma61&theme=holi&no-frame=false&no-bg=false&margin-w=4)
 <br>
 
 ### ✍️ Random Dev Quote
